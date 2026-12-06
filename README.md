@@ -37,11 +37,11 @@ flowchart LR
 
 ## In Production (iOS Personal Finance App)
 
-> *Screenshots below use synthetic demo data from the private SwiftUI iOS app where `GrokGroundedKit` powers the cloud multimodal extraction tier.*
+> *Captured from the private SwiftUI iOS app (empty demo ledger, English locale) where `GrokGroundedKit` powers the cloud multimodal extraction tier.*
 
-<!-- Add 2 sanitized demo screenshots under docs/images/ before publishing:
-![Screenshot Intake & Grounding Review](docs/images/intake-demo.png)
--->
+<p align="center">
+  <img src="docs/images/ios-home.png" alt="PersonalFinance iOS App Home Screen" width="280" />
+</p>
 
 ---
 
