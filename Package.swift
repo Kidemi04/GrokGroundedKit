@@ -11,11 +11,19 @@ let package = Package(
         .library(
             name: "GrokGroundedKit",
             targets: ["GrokGroundedKit"]
+        ),
+        .executable(
+            name: "GrokGroundedDemo",
+            targets: ["GrokGroundedDemo"]
         )
     ],
     targets: [
         .target(
             name: "GrokGroundedKit"
+        ),
+        .executableTarget(
+            name: "GrokGroundedDemo",
+            dependencies: ["GrokGroundedKit"]
         ),
         .testTarget(
             name: "GrokGroundedKitTests",

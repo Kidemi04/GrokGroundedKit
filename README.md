@@ -1,6 +1,6 @@
 # GrokGroundedKit
 
-A zero-dependency Swift package for calling the **xAI / Grok API** with strict structured JSON extraction and deterministic **source-text grounding checks** to catch hallucinated dates, amounts, and merchants on receipts and payment screenshots.
+**[▶ Live Interactive Playground](https://kidemi04.github.io/GrokGroundedKit/)** · Zero-dependency Swift package for the **xAI / Grok API** with strict structured JSON extraction and deterministic **source-text grounding checks** to catch hallucinated dates, amounts, and merchants on receipts and payment screenshots.
 
 Extracted from my private local-first SwiftUI personal finance app (kept closed-source for a future App Store release).
 
@@ -108,7 +108,16 @@ let reply = try await client.streamChat(
 
 ---
 
-## Running Tests
+## Running the CLI Demo & Tests
+
+Run the offline anti-hallucination demo (or pass `XAI_API_KEY` to call live Grok):
+
+```bash
+swift run GrokGroundedDemo
+
+# Or call live xAI Grok API:
+XAI_API_KEY="xai-..." swift run GrokGroundedDemo
+```
 
 All unit tests run offline using `MockHTTPTransport` (no API key or network required):
 
